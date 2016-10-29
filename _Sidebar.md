@@ -1,8 +1,8 @@
 ### Hjem
 ### Planlegging
-* * Gas
-* * Dokumentasjon
-* * Brukerhistorier
-* * Brukermønster
-* * Skisser
-* * Flytdiagram
+* Gas
+* Dokumentasjon
+* Brukerhistorier
+* Brukermønster
+* Skisser
+* Flytdiagram
