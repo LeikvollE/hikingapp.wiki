@@ -1,4 +1,3 @@
-# Produktdokumentasjon
 ## Funksjonelle krav
 * kunne planlegge turer til, fra og mellom Turistforeningens hytter i Hordaland (Isdalen)
 * kunne få kvantitativ og kvalitativ informasjon om turene og hyttene: sengeplasser, betjening og distanser.
