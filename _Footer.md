@@ -1,2 +1,2 @@
-<center>&copy; Leikvoll</center> <br>
-All rights reserved
+<p align="center"> &copy; Leikvoll </p>
+<p align="center">All rights reserved</p>
