@@ -1,2 +1,2 @@
-<center>&copy; Leikvoll</center>
+<center>&copy; Leikvoll</center> <br>
 All rights reserved
