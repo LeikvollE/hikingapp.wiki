@@ -1,2 +1,2 @@
-&copy Leikvoll
+&copy; Leikvoll
 All rights reserved
