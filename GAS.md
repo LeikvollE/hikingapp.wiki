@@ -1,7 +1,7 @@
 ## Goal
 Kunne planlegge turer i fjellområdene rundt Turlagets hytter.
 ## Audience
-Turgåere i Hordaland.
+Turgåere som går tur i Hordaland.
 ## Scope
 Om turer, gi informasjon om:
 * avstand
