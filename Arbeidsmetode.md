@@ -1,0 +1,1 @@
+Vi velger å bruke smidig utvikling når vi arbeider med dette prosijektet av den grunnm at selv om vi har en formening om hvorledes vi skal læøset problemet, har vi ikke i særlig grad erfarintg med prosjekte av samm,e omfang
