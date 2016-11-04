@@ -6,3 +6,4 @@
   * [Produktdokumentasjon](https://github.com/L4443/hikingapp/wiki/Produktdokumentasjon)
   * [Skisser](https://github.com/L4443/hikingapp/wiki/Skisser)
   * [Arbeidsmetode](https://github.com/L4443/hikingapp/wiki/Arbeidsmetode)
+  * [Flytdiagrammer](https://github.com/L4443/hikingapp/wiki/Flytdiagrammer)
