@@ -1,1 +1,1 @@
-Vi velger å bruke smidig utvikling når vi arbeider med dette prosjektet av den grunn at selv om vi har en formening om hvorledes vi skal løse problemet, har vi ikke i særlig grad erfaring med prosjekter av samme omfang.
+Vi velger å bruke smidig utvikling når vi arbeider med dette prosjektet av den grunn at selv om vi har en formening om hvorledes vi skal løse problemet, har vi ikke i særlig grad tidligere erfaring med prosjekter av samme omfang. Ved bruk av smidige metoder kan  vi derfor korrigere og tilpasse oss etterhvert som utviklingen foregår.
