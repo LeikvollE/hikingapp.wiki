@@ -1,1 +1,1 @@
-[https://github.com/L4443/hikingapp/blob/master/Testplan.pdf](https://github.com/L4443/hikingapp/blob/master/Testplan.pdf)
+[Testplan - Google docs](https://docs.google.com/document/d/1VJvoeWqEu8eg3IuefgVf6yf_UXqmm_GpN-y9k3FPl9k/edit?usp=sharing)
