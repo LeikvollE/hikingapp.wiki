@@ -1,1 +1,1 @@
-![Nope](https://github.com/L4443/hikingapp/blob/master/Testplan.pdf)
+[https://github.com/L4443/hikingapp/blob/master/Testplan.pdf](https://github.com/L4443/hikingapp/blob/master/Testplan.pdf)
